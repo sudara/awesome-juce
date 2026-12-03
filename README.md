@@ -13,7 +13,7 @@ Organized by category. Stats update nightly.
 🟠 = no commit in last year  
 🔴 = no commit in the last 3 years  
 
-Your repo missing? [Open a PR to sites.txt with the url and a concise description](https://github.com/sudara/awesome-juce/edit/main/sites.txt).
+Your repo missing? [Open a PR to sites.txt with the url and a concise description](https://github.com/sudara/awesome-juce/edit/main/sites.txt). Note that as of 2026, we are only adding repositories in use by others (e.g. has GitHub stars) or has months of commit history. 
 
 I make more JUCEy content over at https://melatonin.dev/blog
 
