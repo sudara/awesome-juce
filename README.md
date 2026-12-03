@@ -13,7 +13,7 @@ Organized by category. Stats update nightly.
 🟠 = no commit in last year  
 🔴 = no commit in the last 3 years  
 
-Your repo missing? [Open a PR to sites.txt with the url and a concise description](https://github.com/sudara/awesome-juce/edit/main/sites.txt).
+Your repo missing? [Open a PR to sites.txt with the url and a concise description](https://github.com/sudara/awesome-juce/edit/main/sites.txt). Note that as of 2026, we are only adding repositories in use by others (e.g. has GitHub stars) or has months of commit history.
 
 I make more JUCEy content over at https://melatonin.dev/blog
 
@@ -52,7 +52,7 @@ I make more JUCEy content over at https://melatonin.dev/blog
 
 | repo | description | license | ⭐️ | updated |
 | :--- | :--- | :---: | :---: | ---: |
-|[BespokeSynth](https://github.com/BespokeSynth/BespokeSynth) <br/> <sup>by [BespokeSynth](https://github.com/BespokeSynth)</sup> | Cross-Platform Modular synth instrument/environment| GPL-3.0|4784| 11 hours<sub><sup>󠀠󠀠🟢</sup></sub>|
+|[BespokeSynth](https://github.com/BespokeSynth/BespokeSynth) <br/> <sup>by [BespokeSynth](https://github.com/BespokeSynth)</sup> | Cross-Platform Modular synth instrument/environment| GPL-3.0|4784| 12 hours<sub><sup>󠀠󠀠🟢</sup></sub>|
 |[surge](https://github.com/surge-synthesizer/surge) <br/> <sup>by [surge-synthesizer](https://github.com/surge-synthesizer)</sup> | A very active open source rebuild and extension of the classic| GPL-3.0|4197|4 days<sub><sup>󠀠󠀠🟢</sup></sub>|
 |[dexed](https://github.com/asb2m10/dexed) <br/> <sup>by [asb2m10](https://github.com/asb2m10)</sup> | Yamaha DX7 FM multi patform / multi format plugin| GPL-3.0|3701|8 days<sub><sup>󠀠󠀠🟢</sup></sub>|
 |[helio-sequencer](https://github.com/helio-fm/helio-sequencer) <br/> <sup>by [helio-fm](https://github.com/helio-fm)</sup> | One music sequencer for all major platforms, desktop and mobile| GPL-3.0|3604|15 days<sub><sup>󠀠󠀠🟢</sup></sub>|
@@ -67,7 +67,6 @@ I make more JUCEy content over at https://melatonin.dev/blog
 |[Magical8bitPlug2](https://github.com/yokemura/Magical8bitPlug2) <br/> <sup>by [yokemura](https://github.com/yokemura)</sup> | 8-bit gaming console synth| GPL-3.0|403| 1 year<sub><sup>🟠</sup></sub>|
 |[juicysfplugin](https://github.com/Birch-san/juicysfplugin) <br/> <sup>by [Birch-san](https://github.com/Birch-san)</sup> | Soundfont synthesizer| GPL-3.0|339| 5 years<sub><sup>🔴</sup></sub>|
 |[tunefish](https://github.com/paynebc/tunefish) <br/> <sup>by [paynebc](https://github.com/paynebc)</sup> | Virtual Analog synth| GPL-3.0|315| 3 years<sub><sup>🔴</sup></sub>|
-|[OB-Xd](https://github.com/reales/OB-Xd) <br/> <sup>by [reales](https://github.com/reales)</sup> | Virtual Analog modelled Oberheim OB-X with a few extras| |285|29 days<sub><sup>󠀠󠀠🟢</sup></sub>|
 |[Wavetable](https://github.com/FigBug/Wavetable) <br/> <sup>by [FigBug](https://github.com/FigBug)</sup> | A 2 oscillator wavetable synth with flexible modulation options| BSD-3-Clause|222|7 days<sub><sup>󠀠󠀠🟢</sup></sub>|
 |[ChowKick](https://github.com/Chowdhury-DSP/ChowKick) <br/> <sup>by [Chowdhury-DSP](https://github.com/Chowdhury-DSP)</sup> | Kick synthesizer based on old-school drum machine circuits| BSD-3-Clause|210| 4 years<sub><sup>🔴</sup></sub>|
 |[blocks](https://github.com/dan-german/blocks) <br/> <sup>by [dan-german](https://github.com/dan-german)</sup> | Simplified modular synth| GPL-3.0|197| 2 years<sub><sup>🟠</sup></sub>|
@@ -134,14 +133,15 @@ I make more JUCEy content over at https://melatonin.dev/blog
 |[vsts](https://github.com/unplugred/vsts) <br/> <sup>by [unplugred](https://github.com/unplugred)</sup> | A treasure trove of effects and other fun plugins| |101| 3 hours<sub><sup>󠀠󠀠🟢</sup></sub>|
 |[SG-323](https://github.com/greyboxaudio/SG-323) <br/> <sup>by [greyboxaudio](https://github.com/greyboxaudio)</sup> | Authentic emulation of an Ursa Major Stargate 323 Reverb| GPL-3.0|94|3 months<sub><sup>󠀠󠀠🟢</sup></sub>|
 |[cStop](https://github.com/calgoheen/cStop) <br/> <sup>by [calgoheen](https://github.com/calgoheen)</sup> | Tape stop plugin with a few extra goodies| GPL-3.0|86|5 months<sub><sup>󠀠󠀠🟢</sup></sub>|
-|[PerceptoMap](https://github.com/hqrrr/PerceptoMap) <br/> <sup>by [hqrrr](https://github.com/hqrrr)</sup> | Visualizing how we hear: An open-source spectrogram plugin for psychoacoustic audio analysis| AGPL-3.0|84| 14 hours<sub><sup>󠀠󠀠🟢</sup></sub>|
 |[modEQ](https://github.com/tobanteAudio/modEQ) <br/> <sup>by [tobanteAudio](https://github.com/tobanteAudio)</sup> | EQ audio plugin with modulation| GPL-3.0|84| 6 years<sub><sup>🔴</sup></sub>|
+|[PerceptoMap](https://github.com/hqrrr/PerceptoMap) <br/> <sup>by [hqrrr](https://github.com/hqrrr)</sup> | Visualizing how we hear: An open-source spectrogram plugin for psychoacoustic audio analysis| AGPL-3.0|84| 14 hours<sub><sup>󠀠󠀠🟢</sup></sub>|
 |[CHOW](https://github.com/Chowdhury-DSP/CHOW) <br/> <sup>by [Chowdhury-DSP](https://github.com/Chowdhury-DSP)</sup> | Digital Distortion| GPL-3.0|74| 7 years<sub><sup>🔴</sup></sub>|
 |[PhaseVocoder](https://github.com/stekyne/PhaseVocoder) <br/> <sup>by [stekyne](https://github.com/stekyne)</sup> | Phase Vocoder| |70| 5 years<sub><sup>🔴</sup></sub>|
-|[crispy](https://github.com/spensbot/crispy) <br/> <sup>by [spensbot](https://github.com/spensbot)</sup> | Audio Saturation Plugin (VST/AU) made with JUCE| MIT|67| 6 years<sub><sup>🔴</sup></sub>|
 |[quantumVerb](https://github.com/QVbDev/quantumVerb) <br/> <sup>by [QVbDev](https://github.com/QVbDev)</sup> | Convolution Reverb| GPL-3.0|67| 8 years<sub><sup>🔴</sup></sub>|
+|[crispy](https://github.com/spensbot/crispy) <br/> <sup>by [spensbot](https://github.com/spensbot)</sup> | Audio Saturation Plugin (VST/AU) made with JUCE| MIT|67| 6 years<sub><sup>🔴</sup></sub>|
 |[vstSpleeter](https://github.com/gvne/vstSpleeter) <br/> <sup>by [gvne](https://github.com/gvne)</sup> | Uses JUCE and spleeterpp to run spleeter in c++| |66| 6 years<sub><sup>🔴</sup></sub>|
 |[repitch](https://github.com/ellamenop/repitch) <br/> <sup>by [ellamenop](https://github.com/ellamenop)</sup> | MIDI controlled harmonizer| |62| 5 years<sub><sup>🔴</sup></sub>|
+|[jr-granular](https://github.com/szkkng/jr-granular) <br/> <sup>by [szkkng](https://github.com/szkkng)</sup> | Streaming granular synthesis effect| GPL-3.0|58|12 months<sub><sup>󠀠󠀠🟢</sup></sub>|
 |[anotherdelay](https://github.com/dllim/anotherdelay) <br/> <sup>by [dllim](https://github.com/dllim)</sup> | Tape Delay plugin with tape flutter, wow, and saturation emulation| MIT|50| 8 years<sub><sup>🔴</sup></sub>|
 |[ZLEComp](https://github.com/ZL-Audio/ZLEComp) <br/> <sup>by [ZL-Audio](https://github.com/ZL-Audio)</sup> | Compressor plugin with gain reduction history| GPL-3.0|45| 2 years<sub><sup>🟠</sup></sub>|
 |[utility-clone](https://github.com/m1m0zzz/utility-clone) <br/> <sup>by [m1m0zzz](https://github.com/m1m0zzz)</sup> | VST plugin like a Ableton Utility| AGPL-3.0|34|14 days<sub><sup>󠀠󠀠🟢</sup></sub>|
@@ -156,13 +156,13 @@ I make more JUCEy content over at https://melatonin.dev/blog
 |[VibraFlanger](https://github.com/joonastuo/VibraFlanger) <br/> <sup>by [joonastuo](https://github.com/joonastuo)</sup> | Vibrato/Flanger effect plugin made with JUCE| |12| 7 years<sub><sup>🔴</sup></sub>|
 |[ATK-MT2](https://github.com/AudioTK/ATK-MT2) <br/> <sup>by [AudioTK](https://github.com/AudioTK)</sup> | Plugin emulating the MT2 pedal| |9| 5 years<sub><sup>🔴</sup></sub>|
 |[Distortion](https://github.com/joonastuo/Distortion) <br/> <sup>by [joonastuo](https://github.com/joonastuo)</sup> | Waveshaper distortion plugin| |8| 7 years<sub><sup>🔴</sup></sub>|
-|[Lush-Delay](https://github.com/spensbot/Lush-Delay) <br/> <sup>by [spensbot](https://github.com/spensbot)</sup> | A Delay Plugin Made with JUCE| MIT|7| 6 years<sub><sup>🔴</sup></sub>|
 |[Phaser](https://github.com/joonastuo/Phaser) <br/> <sup>by [joonastuo](https://github.com/joonastuo)</sup> | Phaser-effect plugin| |7| 7 years<sub><sup>🔴</sup></sub>|
+|[Lush-Delay](https://github.com/spensbot/Lush-Delay) <br/> <sup>by [spensbot](https://github.com/spensbot)</sup> | A Delay Plugin Made with JUCE| MIT|7| 6 years<sub><sup>🔴</sup></sub>|
 |[TS9](https://github.com/AudioTK/TS9) <br/> <sup>by [AudioTK](https://github.com/AudioTK)</sup> | Plugin modeling the well-known Ibanez TS9 TubeScreamer| |6| 5 years<sub><sup>🔴</sup></sub>|
 |[Chorus](https://github.com/joonastuo/Chorus) <br/> <sup>by [joonastuo](https://github.com/joonastuo)</sup> | LCR Chorus-effect plugin| MIT|5| 7 years<sub><sup>🔴</sup></sub>|
 |[ATKGuitarPreamp](https://github.com/AudioTK/ATKGuitarPreamp) <br/> <sup>by [AudioTK](https://github.com/AudioTK)</sup> | Plugin modeling a guitar preamplifier followed by a tone stack| |4| 5 years<sub><sup>🔴</sup></sub>|
-|[SD1](https://github.com/AudioTK/SD1) <br/> <sup>by [AudioTK](https://github.com/AudioTK)</sup> | Plugin modeling the well-known Boss SD1| |3| 5 years<sub><sup>🔴</sup></sub>|
 |[juce-audio-filters](https://github.com/w-frank/juce-audio-filters) <br/> <sup>by [w-frank](https://github.com/w-frank)</sup> | Collection of digital audio filter plugins using the JUCE DSP module| |3| 6 years<sub><sup>🔴</sup></sub>|
+|[SD1](https://github.com/AudioTK/SD1) <br/> <sup>by [AudioTK](https://github.com/AudioTK)</sup> | Plugin modeling the well-known Boss SD1| |3| 5 years<sub><sup>🔴</sup></sub>|
 |[UniversalDelay](https://github.com/AudioTK/UniversalDelay) <br/> <sup>by [AudioTK](https://github.com/AudioTK)</sup> | A mono delay plugin| |2| 4 years<sub><sup>🔴</sup></sub>|
 |[ATKBassPreamp](https://github.com/AudioTK/ATKBassPreamp) <br/> <sup>by [AudioTK](https://github.com/AudioTK)</sup> | Plugin modeling a bass preamplifier followed by a tone stack| |2| 5 years<sub><sup>🔴</sup></sub>|
 |[Andromeda](https://github.com/AudioTK/Andromeda) <br/> <sup>by [AudioTK](https://github.com/AudioTK)</sup> | A plugin version of the Andromeda version of the Noble ODR-1| |1| 5 years<sub><sup>🔴</sup></sub>|
@@ -264,15 +264,14 @@ I make more JUCEy content over at https://melatonin.dev/blog
 |[Audio-Effects](https://github.com/juandagilc/Audio-Effects) <br/> <sup>by [juandagilc](https://github.com/juandagilc)</sup> | Collection of Audio Effects examples from a book| |905| 6 years<sub><sup>🔴</sup></sub>|
 |[signalsmith-stretch](https://github.com/Signalsmith-Audio/signalsmith-stretch) <br/> <sup>by [Signalsmith-Audio](https://github.com/Signalsmith-Audio)</sup> | Polyphonic pitch/time algorithm| MIT|609| 1 month<sub><sup>󠀠󠀠🟢</sup></sub>|
 |[dsp](https://github.com/Signalsmith-Audio/dsp) <br/> <sup>by [Signalsmith-Audio](https://github.com/Signalsmith-Audio)</sup> | Signalsmith's library of DSP utilities and classes| MIT|290| 2 months<sub><sup>󠀠󠀠🟢</sup></sub>|
-|[formula](https://github.com/soundspear/formula) <br/> <sup>by [soundspear](https://github.com/soundspear)</sup> | Plugin for developing and testing DSP code in real time using C| BSL-1.0|247|7 months<sub><sup>󠀠󠀠🟢</sup></sub>|
 |[pitch_detector](https://github.com/adamski/pitch_detector) <br/> <sup>by [adamski](https://github.com/adamski)</sup> | Pitch estimation based on YIN| |147| 4 years<sub><sup>🔴</sup></sub>|
 |[pMix2](https://github.com/olilarkin/pMix2) <br/> <sup>by [olilarkin](https://github.com/olilarkin)</sup> | pMix - a preset interpolator, plug-in chainer and Faust IDE written with JUCE| |102| 7 years<sub><sup>🔴</sup></sub>|
 |[juce_faustllvm](https://github.com/olilarkin/juce_faustllvm) <br/> <sup>by [olilarkin](https://github.com/olilarkin)</sup> | JUCE Module for embedding the libfaust JIT compiler| |38| 7 years<sub><sup>🔴</sup></sub>|
 |[sst-filters](https://github.com/surge-synthesizer/sst-filters) <br/> <sup>by [surge-synthesizer](https://github.com/surge-synthesizer)</sup> | Surge filters as a separate library| GPL-3.0|34|3 days<sub><sup>󠀠󠀠🟢</sup></sub>|
 |[mammut](https://github.com/kmatheussen/mammut) <br/> <sup>by [kmatheussen](https://github.com/kmatheussen)</sup> | Sound transformation using one single gigantic analysis (no windows)| |33| 2 years<sub><sup>🟠</sup></sub>|
-|[juce-MultiStepEnvelopeGenerator](https://github.com/getdunne/juce-MultiStepEnvelopeGenerator) <br/> <sup>by [getdunne](https://github.com/getdunne)</sup> | Multi Step Envelope Generator| MIT|29| 3 years<sub><sup>🟠</sup></sub>|
 |[ape](https://github.com/jthorborg/ape) <br/> <sup>by [jthorborg](https://github.com/jthorborg)</sup> | Plugin that allows programming C++ DSP code in real time| |29| 1 year<sub><sup>🟠</sup></sub>|
 |[sst-waveshapers](https://github.com/surge-synthesizer/sst-waveshapers) <br/> <sup>by [surge-synthesizer](https://github.com/surge-synthesizer)</sup> | Surge waveshapers as a separate library| GPL-3.0|29|9 months<sub><sup>󠀠󠀠🟢</sup></sub>|
+|[juce-MultiStepEnvelopeGenerator](https://github.com/getdunne/juce-MultiStepEnvelopeGenerator) <br/> <sup>by [getdunne](https://github.com/getdunne)</sup> | Multi Step Envelope Generator| MIT|29| 3 years<sub><sup>🟠</sup></sub>|
 |[SimpleVocoder](https://github.com/Stenzel/SimpleVocoder) <br/> <sup>by [Stenzel](https://github.com/Stenzel)</sup> | Leaky autocorrelation vocoder| |24| 5 years<sub><sup>🔴</sup></sub>|
 |[OverlappingFFTProcessor](https://github.com/DanielRudrich/OverlappingFFTProcessor) <br/> <sup>by [DanielRudrich](https://github.com/DanielRudrich)</sup> | Class for buffering samples for FFT processing| AGPL-3.0|16| 7 years<sub><sup>🔴</sup></sub>|
 |[ob_HIIR](https://github.com/AndrewJJ/ob_HIIR) <br/> <sup>by [AndrewJJ](https://github.com/AndrewJJ)</sup> | JUCE module wrappler for Laurent DeSoras' upsampling and downsampling library| LGPL-2.1|15| 3 years<sub><sup>🔴</sup></sub>|
@@ -394,7 +393,6 @@ I make more JUCEy content over at https://melatonin.dev/blog
 |[KlonCentaur](https://github.com/jatinchowdhury18/KlonCentaur) <br/> <sup>by [jatinchowdhury18](https://github.com/jatinchowdhury18)</sup> | Analog guitar pedal emulation using the RTNeural real time framework| BSD-3-Clause|390| 5 years<sub><sup>🔴</sup></sub>|
 |[rave_vst](https://github.com/acids-ircam/rave_vst) <br/> <sup>by [acids-ircam](https://github.com/acids-ircam)</sup> | Realtime Audio Variational autoEncoder (RAVE) packaged as a vst| other|190| 3 years<sub><sup>🔴</sup></sub>|
 |[micro-tcn](https://github.com/csteinmetz1/micro-tcn) <br/> <sup>by [csteinmetz1](https://github.com/csteinmetz1)</sup> | Efficient real-time modeling of analog dynamic range compression| Apache-2.0|177| 4 years<sub><sup>🔴</sup></sub>|
-|[infermux](https://github.com/greynewell/infermux) <br/> <sup>by [greynewell](https://github.com/greynewell)</sup> | Local LLMs in your DAW in VST, AU, AAX with llama.cpp| MIT|93|5 months<sub><sup>󠀠󠀠🟢</sup></sub>|
 |[TensorFlowVST](https://github.com/Cyril-Meyer/TensorFlowVST) <br/> <sup>by [Cyril-Meyer](https://github.com/Cyril-Meyer)</sup> | Example of using a TensorFlow Keras model in a VST| |18| 5 years<sub><sup>🔴</sup></sub>|
 
 ## Hardware
@@ -429,4 +427,4 @@ I make more JUCEy content over at https://melatonin.dev/blog
 |[juce_emscripten](https://github.com/Casperaki/juce_emscripten) <br/> <sup>by [Casperaki](https://github.com/Casperaki)</sup> | Port of JUCE for the browser via Emscripten (maintained)| other|9| 4 years<sub><sup>🔴</sup></sub>|
 
 
-294 entries as of 2026-12-03
+283 entries as of 2026-12-03
