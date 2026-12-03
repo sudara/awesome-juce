@@ -4,7 +4,7 @@ Building a JUCE plugin used to take months of work, so quantity was limited and 
 
 With agents now writing piles of code, the volume of submissions is unsustainable. To keep the list useful, as of December 2026, I'm only including new projects that are used by others (have GitHub star activity) and/or maintained over time. 
 
-To be clear: if this is something you vibed within the last week or two, awesome! But please return when it has been maintained over time and is in use by others. I am be stricter on including plugins than libraries, as the latter have more value to the dev community. 
+To be clear: if this is something you vibed within the last week or two, awesome! But please return when it has been maintained over time and is in use by others. I am more strict with plugins than libraries, as the latter have more value to the dev community. 
 
 * [ ] You have an open source license file in the repo
 * [ ] This project has been maintained for at least 6 months (3 for libraries, modules, templates and tooling)
