@@ -38,6 +38,7 @@ Organized by category. Stats update nightly.
 🟢 = updated recently  
 🟠 = no commit in last year  
 🔴 = no commit in the last 3 years  
+⚪️ = archived  
 
 Your repo missing? [Open a PR to sites.txt with the url and a concise description](https://github.com/sudara/awesome-juce/edit/main/sites.txt). Note that as of 2026, we are only adding repositories in use by others (e.g. has GitHub stars) or has months of commit history.
 
@@ -65,6 +66,8 @@ File.open('sites.txt') do |file|
           license = repo.license.nil? ? "" : repo.license[:spdx_id].gsub('NOASSERTION', "other")
           last_committed_at = client.commits(name_and_repo).first[:commit][:committer][:date]
           status = case
+            when repo.archived
+              "<sub><sup>⚪️</sup></sub>"
             when last_committed_at > 1.year.ago 
               "<sub><sup>󠀠󠀠🟢</sup></sub>"
             when last_committed_at > 3.years.ago
@@ -72,7 +75,7 @@ File.open('sites.txt') do |file|
             else
               "<sub><sup>🔴</sup></sub>"
             end
-          date = "#{time_ago_in_words(last_committed_at).gsub(/about|almost|over/, "").gsub(" "," ")}"
+          date = repo.archived ? "ARCHIVED" : "#{time_ago_in_words(last_committed_at).gsub(/about|almost|over/, "").gsub(" "," ")}"
           table_row = "|[#{repo.name}](#{repo.html_url}) <br/> <sup>by [#{repo.owner[:login]}](#{repo.owner.html_url})</sup> | #{description.strip}| #{license}|#{repo.stargazers_count}|#{date}#{status}|\n"
           rows << [repo.stargazers_count, table_row]
         rescue Octokit::NotFound
