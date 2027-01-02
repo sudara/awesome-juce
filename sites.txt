@@ -145,6 +145,7 @@ https://github.com/ffAudio/Frequalizer Equalizer using JUCE's dsp module
 https://github.com/ffAudio/ff_meters LED meters for JUCE audio buffers
 https://github.com/SoundDevelopment/sound_meter Resizable efficient peak meters
 https://github.com/egor-sm/even 12-band parametric EQ
+https://github.com/kevin-jenkins/biltroy-scope Measure what a plugin or chain does to your audio: frequency response, distortion, dynamics, stereo and null
 
 ## Midi 
 
